@@ -4,7 +4,8 @@ Now that everything has been sorted out with all your accounts you are ready to 
 
 We provide a view controller that contains everything it needs to load the widget into an empty view as long as you provide your credentials. The simplest implementation for sub-classing the `PrizeoutViewController` would look as follows 
 
-```ios
+```swift
+
 import Prizeout
 
 class ViewController: PrizeoutViewController {
