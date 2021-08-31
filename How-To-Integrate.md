@@ -2,4 +2,30 @@ Now that everything has been sorted out with all your accounts you are ready to 
 
 ## Subclassing `PrizeoutViewController`
 
-## Using the `WKSafariView` 
+We provide a view controller that contains everything it needs to load the widget into an empty view as long as you provide your credentials. The simplest implementation for sub-classing the `PrizeoutViewController` would look as follows 
+
+```
+import Prizeout
+
+class ViewController: PrizeoutViewController {
+    
+    override func viewDidLoad() {
+        do{
+           try super.setCredentials(sessionId: "XXXXXXX", partnerId: "XXXXXXXXX", userId: "abc123", balance: 2000)
+        } catch {
+            print("Error Setting Credentials")
+        }
+        super.viewDidLoad()
+    }
+}
+```
+
+You should use this style implementation when you need fine grain control over the view and any other functionality it will have. 
+
+
+
+
+## Using the `PrizeoutSafariView` 
+
+We also offer the functionality to launch the widget using iOS's underlying safari functionality. This will launch the widget in a safari style view (without a navigation bar) and provide the user will all the functionality of the widget. The key difference with this implementation is that it shares the cookie space with the users safari instance and any authentication tokens can be leveraged to provider a smoother experience. 
+
