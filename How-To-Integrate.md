@@ -5,8 +5,10 @@ Now that everything has been sorted out with all your accounts you are ready to 
 Prizeout will provide you with two sets of credentials, your initial testing credentials will be for the `sandbox` environment and once all your integration and testing work is completed you will be provided `production` credentials. Environments for all Prizeout native resources can be set with the `Environment` enum; 
 
 ```swift
+
 Environment.sandbox
 Environment.production
+
 ```
 
 
