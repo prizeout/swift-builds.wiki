@@ -37,11 +37,20 @@ class ViewController: PrizeoutViewController {
 ### Events 
 There are two events you can override in your subclass implementation of the view controller, one for each of our callbacks. You will need to override the `onClose` method to control navigation out of the widget. Overriding of the `onInit` method is optional. 
 
-#### onClose
-Your view controller should provide an override of the `onClose` method where your code will navigate back to the appropriate place in your app. 
+#### `func onClose`
+Your view controller should provide an override of the `onClose` method where your code will navigate back to the appropriate place in your app. For example, if you are using a navigation controller and have pushed the `PrizeoutViewController` onto the view stack you can pop out of it as follows: 
 
+```swift
+    override func onClose(){
+        if let navController = self.navigationController {
+            navController.popViewController(animated: true)
+        }
+    }
+```
 
+#### `func onInit` 
 
+This is the native override for our web `onInit` callback, you can use this to deal with anything you might want to deal with in the background after the widget has initialized. There is no requirement to override this, it's provided for you if you need it. 
 
 
 ## Using the `PrizeoutSafariView` 
