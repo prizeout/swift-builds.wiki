@@ -34,7 +34,12 @@ class ViewController: PrizeoutViewController {
 }
 ```
 
-You should use this style implementation when you need fine grain control over the view and any other functionality it will have. 
+### Events 
+There are two events you can override in your subclass implementation of the view controller, one for each of our callbacks. You will need to override the `onClose` method to control navigation out of the widget. Overriding of the `onInit` method is optional. 
+
+#### onClose
+Your view controller should provide an override of the `onClose` method where your code will navigate back to the appropriate place in your app. 
+
 
 
 
