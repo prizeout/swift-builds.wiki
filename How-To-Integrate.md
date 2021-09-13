@@ -51,9 +51,3 @@ Your view controller should provide an override of the `onClose` method where yo
 #### `func onInit` 
 
 This is the native override for our web `onInit` callback, you can use this to deal with anything you might want to deal with in the background after the widget has initialized. There is no requirement to override this, it's provided for you if you need it. 
-
-
-## Using the `PrizeoutSafariView` 
-
-We also offer the functionality to launch the widget using iOS's underlying safari functionality. This will launch the widget in a safari style view (without a navigation bar) and provide the user will all the functionality of the widget. The key difference with this implementation is that it shares the cookie space with the users safari instance and any authentication tokens can be leveraged to provider a smoother experience. 
-
