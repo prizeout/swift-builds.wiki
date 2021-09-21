@@ -1,5 +1,3 @@
-Welcome to the Prizeout Mac/iOS SDK. Our SDK will allow you to easily integrate Prizeout into your iOS application. 
+Welcome to the Prizeout iOS SDK. Our SDK will allow you to easily integrate Prizeout into your iOS application. 
 
-- Requirements 
-- Setting up your partner account 
-- How To Integrate 
+- [How To Integrate](https://github.com/prizeout/swift-builds/wiki/How-To-Integrate)
