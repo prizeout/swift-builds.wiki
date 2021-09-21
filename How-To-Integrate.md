@@ -19,7 +19,7 @@ Environment.production
 
 ## Subclassing `PrizeoutViewController`
 
-We provide a view controller that contains everything it needs to load the widget into an empty view as long as you provide your credentials. The simplest implementation for sub-classing the `PrizeoutViewController` would look as follows 
+We provide a view controller that contains everything needed to load the widget into an empty view as long as you provide your credentials. The simplest implementation for sub-classing the `PrizeoutViewController` would look as follows 
 
 ```swift
 
