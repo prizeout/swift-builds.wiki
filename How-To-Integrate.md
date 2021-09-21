@@ -52,6 +52,3 @@ Your view controller should provide an override of the `onClose` method where yo
 
 This is the native override for our web `onInit` callback, you can use this to deal with anything you might want to deal with in the background after the widget has initialized. There is no requirement to override this, it's provided for you if you need it. 
 
-#### `func onSession` 
-
-Allows you to override the onSession call and take any action you might need to in this block. This override is not required and is provided for your use. 
