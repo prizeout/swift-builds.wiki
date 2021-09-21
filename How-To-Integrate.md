@@ -37,17 +37,20 @@ class ViewController: PrizeoutViewController {
 }
 ```
 
+#### Display options 
+When subclassing the view controller you should consider the various options for setting presentation style if you are presenting this modally to a user. As of iOS 13 Apple has a [new default card style presentation](https://developer.apple.com/documentation/uikit/uimodalpresentationstyle/automatic) for modals when left in the `automatic` mode. This has the advantage of displaying our widget and allowing a top-down swipe exit leveraging the native functionality within iOS along with your override of the Prizeout `onClose` function (see below). [You can also chose](https://developer.apple.com/documentation/uikit/uimodalpresentationstyle/fullscreen) `fullscreen` which will present the modal on the whole screen. You can leverage the `onClose` override to then do any exit navigation you need to do. 
+
+
+
 ### Events 
 There are two events you can override in your subclass implementation of the view controller, one for each of our callbacks. You will need to override the `onClose` method to control navigation out of the widget. Overriding of the `onInit` method is optional. 
 
 #### `func onClose`
-Your view controller should provide an override of the `onClose` method where your code will navigate back to the appropriate place in your app. For example, if you are using a navigation controller and have pushed the `PrizeoutViewController` onto the view stack you can pop out of it as follows: 
+Your view controller should provide an override of the `onClose` method where your code will navigate back to the appropriate place in your app. For example, if you are using a navigation controller and have pushed the `PrizeoutViewController` onto the view stack you can dismiss it as follows:
 
 ```swift
     override func onClose(){
-        if let navController = self.navigationController {
-            navController.popViewController(animated: true)
-        }
+        self.dismiss(animated: true, completion: nil)
     }
 ```
 
