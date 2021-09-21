@@ -26,9 +26,10 @@ class ViewController: PrizeoutViewController {
         do{
            try super.setCredentials(sessionId: "XXXXXXX", 
                                     partnerId: "XXXXXXXXX", 
-                                    userId: "abc123", 
+                                    userId: "123", 
+                                    email: "test@prizeout.com
                                     balance: 2000, 
-                                    environment:Environment.candidate)
+                                    environment:Environment.sandbox)
         } catch {
             print("Error Setting Credentials")
         }
