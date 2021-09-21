@@ -24,8 +24,11 @@ class ViewController: PrizeoutViewController {
     
     override func viewDidLoad() {
         do{
-           try super.setCredentials(sessionId: "XXXXXXX", partnerId: "XXXXXXXXX", 
-                                       userId: "abc123", balance: 2000, environment:Environment.candidate)
+           try super.setCredentials(sessionId: "XXXXXXX", 
+                                    partnerId: "XXXXXXXXX", 
+                                    userId: "abc123", 
+                                    balance: 2000, 
+                                    environment:Environment.candidate)
         } catch {
             print("Error Setting Credentials")
         }
