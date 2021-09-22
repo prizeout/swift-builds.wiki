@@ -45,7 +45,7 @@ class ViewController: PrizeoutViewController {
 ```
 
 #### Using Balance Bins 
-If you would prefer to pass across a range for your users balance you can do so with balance bins or by directly passing `blanceMin` and `balanceMax` working off the previous example you would switch it to 
+If you would prefer to pass across a range for your users balance you can do so with balance bins or by directly passing `blanceMin` and `balanceMax` working off the previous example you would switch it to one of the following:
 
 using our pre-configured balance bins
 ```swift
@@ -54,7 +54,7 @@ try super.setCredentials(sessionId: "1",
                                      apiKey: "9c561f2285c1e4142ab41fa4de67b3f1",
                                      userId: "123",
                                      email: "tester@prizeout.com",
-                                     balanceBin: BalanceBin.min1000000_2500000
+                                     balanceBin: BalanceBin.min1000000_2500000,
                                      environment: Environment.sandbox)
 ```
 
