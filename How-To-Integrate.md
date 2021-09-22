@@ -60,7 +60,7 @@ try super.setCredentials(sessionId: "1",
 
 directly passing `balanceMin` and `balanceMax`:
 ```swift
-super.setCredentials(sessionId: "1",
+try super.setCredentials(sessionId: "1",
                                      partnerId: "298dad54-4d58-4aba-a374-636ec1c8c991",
                                      apiKey: "9c561f2285c1e4142ab41fa4de67b3f1",
                                      userId: "123",
