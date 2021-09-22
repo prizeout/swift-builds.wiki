@@ -33,7 +33,7 @@ class ViewController: PrizeoutViewController {
                                     partnerId: "XXXXXXXXXXX", 
                                     apiKey: "XXXXXXXXXXX",
                                     userId: "123", 
-                                    email: "test@prizeout.com,
+                                    email: "test@prizeout.com",
                                     balance: 2000, 
                                     environment:Environment.sandbox)
         } catch {
