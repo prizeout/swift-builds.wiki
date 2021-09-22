@@ -33,7 +33,7 @@ class ViewController: PrizeoutViewController {
                                     partnerId: "XXXXXXXXXXX", 
                                     apiKey: "XXXXXXXXXXX",
                                     userId: "123", 
-                                    email: "test@prizeout.com
+                                    email: "test@prizeout.com,
                                     balance: 2000, 
                                     environment:Environment.sandbox)
         } catch {
@@ -43,6 +43,33 @@ class ViewController: PrizeoutViewController {
     }
 }
 ```
+
+#### Using Balance Bins 
+If you would prefer to pass across a range for your users balance you can do so with balance bins or by directly passing `blance_min` and `balance_max` working off the previous example you would switch it to 
+
+using our pre-configured balance bins
+```swift
+try super.setCredentials(sessionId: "1",
+                                     partnerId: "298dad54-4d58-4aba-a374-636ec1c8c991",
+                                     apiKey: "9c561f2285c1e4142ab41fa4de67b3f1",
+                                     userId: "123",
+                                     email: "tester@prizeout.com",
+                                     balanceBin: BalanceBin.min1000000_2500000
+                                     environment: Environment.sandbox)
+```
+
+directly passing `balanceMin` and `balanceMax`:
+```swift
+super.setCredentials(sessionId: "1",
+                                     partnerId: "298dad54-4d58-4aba-a374-636ec1c8c991",
+                                     apiKey: "9c561f2285c1e4142ab41fa4de67b3f1",
+                                     userId: "123",
+                                     email: "tester@prizeout.com",
+                                     balanceMin: 1000,
+                                     balanceMax: 100000,
+                                     environment: Environment.sandbox)
+```
+
 
 #### Display options 
 When subclassing the view controller you should consider the various options for setting presentation style if you are presenting this modally to a user. As of iOS 13 Apple has a [new default card style presentation for modals when left in the `automatic` mode](https://developer.apple.com/documentation/uikit/uimodalpresentationstyle/automatic). This has the advantage of displaying our widget and allowing a top-down swipe exit leveraging the native functionality within iOS along with your override of the Prizeout [`onClose`](https://github.com/prizeout/swift-builds/wiki/How-To-Integrate#func-onclose) function. [You can also chose `fullscreen`](https://developer.apple.com/documentation/uikit/uimodalpresentationstyle/fullscreen) which will present the modal on the whole screen. You can leverage the [`onClose`](https://github.com/prizeout/swift-builds/wiki/How-To-Integrate#func-onclose) override to then do any exit navigation you need to do. 
