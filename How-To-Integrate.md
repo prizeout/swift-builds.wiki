@@ -45,7 +45,7 @@ class ViewController: PrizeoutViewController {
 ```
 
 #### Using Balance Bins 
-If you would prefer to pass across a range for your users balance you can do so with balance bins or by directly passing `blance_min` and `balance_max` working off the previous example you would switch it to 
+If you would prefer to pass across a range for your users balance you can do so with balance bins or by directly passing `blanceMin` and `balanceMax` working off the previous example you would switch it to 
 
 using our pre-configured balance bins
 ```swift
