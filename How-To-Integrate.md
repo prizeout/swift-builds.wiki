@@ -31,6 +31,7 @@ class ViewController: PrizeoutViewController {
         do{
            try super.setCredentials(sessionId: "XXXXXXXXXXX", 
                                     partnerId: "XXXXXXXXXXX", 
+                                    partnerName:"XXXXXXXX",
                                     apiKey: "XXXXXXXXXXX",
                                     userId: "123", 
                                     email: "test@prizeout.com",
@@ -51,6 +52,7 @@ directly passing `balanceMin` and `balanceMax`:
 ```swift
 try super.setCredentials(sessionId: "1",
                                      partnerId: "298dad54-4d58-4aba-a374-636ec1c8c991",
+                                     partnerName: "testPartner"
                                      apiKey: "9c561f2285c1e4142ab41fa4de67b3f1",
                                      userId: "123",
                                      email: "tester@prizeout.com",
@@ -63,6 +65,7 @@ using our pre-configured balance bins
 ```swift
 try super.setCredentials(sessionId: "1",
                                      partnerId: "298dad54-4d58-4aba-a374-636ec1c8c991",
+                                     partnerName: "testPartner"
                                      apiKey: "9c561f2285c1e4142ab41fa4de67b3f1",
                                      userId: "123",
                                      email: "tester@prizeout.com",
